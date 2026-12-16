@@ -32,10 +32,21 @@
     </div>
 
     <div class="Heading-Video">
-      <video id="gameplay" autoplay muted class="header-video" onclick="this.muted = !this.muted;">
+      <video
+        id="gameplay"
+        muted
+        playsinline
+        controls
+        preload="none"
+        poster="Images/Logo.png"
+        class="header-video"
+      >
         <source src="Video/LogoReveal.mp4" type="video/mp4" />
-        <source src="Video/Trailer.mp4" type="video/mp4" />
       </video>
+      <button id="trailer-button" class="TrailerButton" type="button">
+        Watch full trailer (large download)
+      </button>
+      <p id="trailer-status" class="TrailerStatus" role="status" aria-live="polite"></p>
     </div>
 
     <div class="container">
@@ -431,13 +442,19 @@
 
     <div class="container">
       <div class="Game">
-        <canvas id="unity-canvas" width="800" height="600" tabindex="-1"></canvas>
+        <button id="unity-start-button" class="GameStartButton" type="button">
+          Load game (large download)
+        </button>
+        <canvas id="unity-canvas" width="800" height="600" tabindex="-1" hidden></canvas>
         <div id="unity-loading-bar">
           <div id="unity-progress-bar-empty">
             <div id="unity-progress-bar-full"></div>
           </div>
         </div>
         <div id="unity-warning"></div>
+        <p id="unity-status" class="GameStatus" role="status" aria-live="polite">
+          The game loads only when you choose to start it.
+        </p>
         <div id="unity-footer">
           <div id="unity-fullscreen-button"></div>
           <div id="unity-build-title">EscapeRoom</div>
@@ -465,7 +482,7 @@
     </div>
 
     <div class= "container">
-      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeyC_yD4d3C3DYvFAsjVSe04jTo0GJkZgWAAMCVS7ST8sxLJA/viewform?embedded=true" width="100%" height="1750" frameborder="0" marginheight="0" marginwidth="0" style="margin-top: 7vw;">Wird geladen…</iframe>
+      <iframe loading="lazy" title="Feedback form" src="https://docs.google.com/forms/d/e/1FAIpQLSeyC_yD4d3C3DYvFAsjVSe04jTo0GJkZgWAAMCVS7ST8sxLJA/viewform?embedded=true" width="100%" height="1750" frameborder="0" marginheight="0" marginwidth="0" style="margin-top: 7vw;">Wird geladen…</iframe>
     </div>
     
   </body>

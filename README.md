@@ -13,8 +13,9 @@ improvements after the original project wound down.
 
 ## Play online
 
-Open the project's GitHub Pages site in a modern browser. The Unity WebGL game
-is a large download (about 58 MB) and is loaded only after selecting
+**[Play Math Escape Room on GitHub Pages](https://leveladude.github.io/MathEscapeRoom/)**
+
+The Unity WebGL game is a large download (about 58 MB) and is loaded only after selecting
 **Load game** on the page. A stable connection and a device with enough
 available memory are recommended. The 83 MB full trailer is also optional and
 starts downloading only when its button is selected.

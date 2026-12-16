@@ -55,6 +55,8 @@ body {
 
 .Heading-Video {
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
   background-color: black;
 }
@@ -63,6 +65,23 @@ body {
   width: 100%;
   box-shadow: 0 3px 12px 12px rgba(0, 0, 0, 0.3);
   cursor: pointer;
+}
+
+.TrailerButton {
+  margin: 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid aquamarine;
+  background-color: black;
+  color: aquamarine;
+  cursor: pointer;
+}
+
+.TrailerButton:disabled {
+  cursor: wait;
+}
+
+.TrailerStatus {
+  color: aquamarine;
 }
 
 .Heading2 {
@@ -223,17 +242,84 @@ body {
 .Game {
   text-align: center;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   border: none;
   position: relative;
   cursor: pointer;
+  min-height: clamp(18rem, 50vw, 600px);
+  overflow: hidden;
+  background-color: #131212;
 }
 
-.Gameframe {
-  height: 50vw;
+#unity-canvas {
   width: 100%;
-  border: none;
+  max-width: 800px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  background-color: #131212;
+}
+
+.GameStartButton {
+  padding: 1rem 1.5rem;
+  border: 2px solid aquamarine;
+  border-radius: 0.4rem;
+  background-color: black;
+  color: aquamarine;
+  font: inherit;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  cursor: pointer;
+}
+
+.GameStartButton:disabled {
+  cursor: wait;
+}
+
+.GameStatus {
+  max-width: 90%;
+  margin: 0.75rem;
+  color: aquamarine;
+  font-size: 1rem;
+}
+
+#unity-loading-bar {
+  width: min(80%, 300px);
+  height: 1rem;
+  border: 1px solid aquamarine;
+}
+
+#unity-progress-bar-empty,
+#unity-progress-bar-full {
+  height: 100%;
+}
+
+#unity-progress-bar-full {
+  width: 0;
+  background-color: aquamarine;
+  transition: width 150ms linear;
+}
+
+#unity-warning {
+  position: absolute;
+  top: 0.5rem;
+  left: 50%;
+  z-index: 1;
+  width: min(90%, 600px);
+  transform: translateX(-50%);
+}
+
+.unity-banner {
+  padding: 0.75rem;
+  color: black;
+}
+
+.unity-banner-warning {
+  background-color: #ffe66d;
+}
+
+.unity-banner-error {
+  background-color: #ff7777;
 }
 
 .FullscreenBUTTON {
